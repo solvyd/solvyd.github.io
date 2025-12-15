@@ -1,0 +1,169 @@
+site_name: Solvyd Documentation
+site_description: Next-Generation CI/CD Platform
+site_author: Solvyd Team
+site_url: https://solvyd.github.io/
+
+repo_name: solvyd/solvyd
+repo_url: https://github.com/solvyd/solvyd
+edit_uri: ""
+
+theme:
+  name: material
+  language: en
+  palette:
+    # Palette toggle for light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+  - awesome-pages
+  - mermaid2
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - meta
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      repo_url_shorthand: true
+      user: solvyd
+      repo: solvyd
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/solvyd/solvyd
+  analytics:
+    provider: google
+    property: !ENV GOOGLE_ANALYTICS_KEY
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Quick Start: getting-started/quickstart.md
+      - Installation: getting-started/installation.md
+      - Detailed Guide: getting-started/detailed-guide.md
+      - First Pipeline: getting-started/first-pipeline.md
+      - Configuration: getting-started/configuration.md
+  - User Guide:
+      - Overview: guides/overview.md
+      - Jobs & Pipelines: guides/jobs-pipelines.md
+      - Workers: guides/workers.md
+      - Artifacts: guides/artifacts.md
+      - Deployments: guides/deployments.md
+      - GitOps Configuration: guides/gitops.md
+      - GitOps Advanced: guides/gitops-advanced.md
+      - Monitoring: guides/monitoring.md
+  - Architecture:
+      - System Overview: architecture/overview.md
+      - Detailed Architecture: architecture/detailed-architecture.md
+      - API Server: architecture/api-server.md
+      - Worker Agent: architecture/worker-agent.md
+      - Database Schema: architecture/database.md
+      - Scalability: architecture/scalability.md
+      - CI/CD Separation: architecture/ci-cd-separation.md
+  - Plugin Development:
+      - Introduction: plugins/introduction.md
+      - Installation Guide: plugins/installation-guide.md
+      - Architecture: plugins/architecture.md
+      - Plugin SDK: plugins/sdk.md
+      - Creating Plugins: plugins/creating-plugins.md
+      - Plugin Types: plugins/plugin-types.md
+      - Examples: plugins/examples.md
+      - Enterprise Plugins: plugins/enterprise-plugins.md
+  - Enterprise Security:
+      - Overview: security/overview.md
+      - Quick Start: security/quick-start.md
+      - Enterprise Security: security/enterprise-security.md
+      - SAST with SonarQube: security/sast.md
+      - Container Scanning: security/container-scanning.md
+      - DAST with OWASP ZAP: security/dast.md
+      - Dependency Scanning: security/dependency-scanning.md
+      - License Compliance: security/license-compliance.md
+      - Security Best Practices: security/best-practices.md
+  - Deployment:
+      - Overview: deployment/overview.md
+      - Docker Compose: deployment/docker-compose.md
+      - Kubernetes: deployment/kubernetes.md
+      - Production Setup: deployment/production.md
+      - High Availability: deployment/high-availability.md
+      - Backup & Recovery: deployment/backup-recovery.md
+  - API Reference:
+      - REST API: api-reference/rest-api.md
+      - WebSocket API: api-reference/websocket.md
+      - Metrics: api-reference/metrics.md
+  - Internals:
+      - Job Scheduling: internals/scheduling.md
+      - Worker Management: internals/worker-management.md
+      - Plugin System: internals/plugin-system.md
+      - Database Design: internals/database-design.md
+      - Metrics & Observability: internals/metrics.md
+  - Examples:
+      - Basic Pipeline: examples/basic-pipeline.md
+      - Multi-Stage Build: examples/multi-stage.md
+      - GitOps Setup: examples/gitops-setup.md
+      - Enterprise Pipeline: examples/enterprise-pipeline.md
+  - Project Status: project-status.md
+  - Contributing: contributing.md
+  - Changelog: changelog.md
