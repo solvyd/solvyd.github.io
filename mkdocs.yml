@@ -144,6 +144,8 @@ nav:
       - Security Best Practices: security/best-practices.md
   - Deployment:
       - Overview: deployment/overview.md
+      - Kubernetes Setup: deployment/kubernetes-setup.md
+      - Kubernetes Quick Reference: deployment/kubernetes-quickref.md
       - Docker Compose: deployment/docker-compose.md
       - Kubernetes: deployment/kubernetes.md
       - Production Setup: deployment/production.md
